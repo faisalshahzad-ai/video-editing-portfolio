@@ -11,12 +11,18 @@ Video editing portfolio by **Faisal Shahzad Naeem**.
 
 ## How projects are organized
 
-Large video files are not stored in this repository. Each project is presented with a preview thumbnail/screenshot and a watch link, in numbered order:
+Large video files are not stored in this repository. Each project is presented in numbered order with a preview thumbnail/screenshot (maximum two per project) and a watch link:
 
 | No. | Project | Type | Preview | Watch |
 |---|---|---|---|---|
-| 01 | To be added | Reel / YouTube / Promo | Thumbnail | Link |
+
+Projects will be listed here as they are published.
 
 ## Notes
 
 Clean, engaging edits ready for your brand. Sample / demo work.
+
+## Contact
+
+- Email: sg6616640@gmail.com
+- GitHub: https://github.com/faisalshahzad-ai
